@@ -6,4 +6,4 @@ The intention is to group JavaScript Functions into ranges.
 Those ranges are:
 * [STRING](module_string)
 * [CSS](module_css)
-* DOM
+* [DOM](module_dom)
