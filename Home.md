@@ -1,1 +1,9 @@
-Welcome to the anybodyJS wiki!
+## Welcome to the anybodyJS wiki!
+
+anybodyJS library consists of several JavaScript Modules.
+The intention is to group JavaScript Functions into ranges.
+
+Those ranges are:
+* STRING
+* CSS
+* DOM
